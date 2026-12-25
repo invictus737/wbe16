@@ -1,0 +1,17 @@
+WBE16, WideBand Evolution Codec 16
+Copyright (C) 2026 Cristian Termure (YO3TCO) <yo3tco@gmail.com>
+https://wbe16-codec.pages.dev
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as
+published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version. It is
+distributed WITHOUT ANY WARRANTY. See LICENSE. A commercial licence is available instead: see COMMERCIAL.md.
+
+Additional terms under section 7 of the GNU GPL version 3:
+
+(b) Keep this attribution in the source, in the documentation, and in the Appropriate Legal Notices that an interactive program
+    containing WBE16 displays:
+        "Uses the WBE16 speech codec by Cristian Termure (YO3TCO)"
+(c) Do not misrepresent the origin of WBE16. Mark modified versions as modified, with the date and who changed them.
+(e) No right is granted to use the name WBE16 as a trade mark. See TRADEMARKS.md.
+
+The codec's tables and network were trained on third-party recordings, credited in DATA.md.
